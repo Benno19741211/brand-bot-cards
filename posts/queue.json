@@ -1,0 +1,98 @@
+[
+ {
+  "date": "2026-12-22",
+  "pillar": "Dance",
+  "image": "posts/ready/2026-12-22-two-left-feet.jpg",
+  "art": "posts/art/two-left-feet.html",
+  "url": "ceroc.com",
+  "foot": "#1b1b1b",
+  "format": "find it",
+  "altText": "24 blue shoe prints on yellow. 23 are left feet and one is a right foot. Text: 'I've got two left feet.' Try 23. There's one right foot in here. Find it.",
+  "question": "How many seconds did it take you to find it?",
+  "idea": "Everyone says 'I've got two left feet' before a first class. Nobody has. The first night is spotting the odd one out in a sea of confusion, then suddenly you see it. (The answer: middle row, fifth from the left. Give it away only in a reply, never in the caption.)"
+ },
+ {
+  "date": "2026-12-24",
+  "pillar": "Story",
+  "image": "posts/ready/2026-12-24-family-story-radio.jpg",
+  "art": "posts/art/family-story-radio.html",
+  "url": "whoareyoutogivemeadvice.co.uk",
+  "foot": "#FFF3DC",
+  "format": "big object",
+  "altText": "An old wooden radio draped in fairy lights. Text: What story does your family tell every single Christmas?",
+  "question": "What story does your family tell every single Christmas?",
+  "idea": "From 'A Story to Tell' on Radio Bath: everyone has one, and at Christmas they all come out, whether you've heard them or not."
+ },
+ {
+  "date": "2026-12-25",
+  "pillar": "Christmas (no selling today)",
+  "image": "posts/ready/2026-12-25-christmas-bingo.jpg",
+  "art": "posts/art/christmas-bingo.html",
+  "url": "ceroc.com",
+  "foot": "#FFF6E3",
+  "format": "bingo",
+  "altText": "A Christmas bingo card with nine squares, including asleep by 3pm, one lonely sprout and dancing in the kitchen.",
+  "question": "How many have you got so far?",
+  "idea": "Short and warm Christmas Day post, 40 to 70 words. No offer, no venues, no selling. Dancing in the kitchen counts double."
+ },
+ {
+  "date": "2026-12-28",
+  "pillar": "Book",
+  "image": "posts/ready/2026-12-28-the-list.jpg",
+  "art": "posts/art/the-list.html",
+  "url": "whoareyoutogivemeadvice.co.uk",
+  "foot": "#12324a",
+  "format": "pick a letter",
+  "altText": "A yellow note stuck to a fridge headed Jobs (October): A the dripping tap, B the odd socks, C that one email, D the squeaky door, E the charity shop bag. Text: Which one's still on your list?",
+  "question": "A, B, C, D or E: which one's still on your list?",
+  "idea": "Book ch 31, Complete the job: finish the last 10% and feel your mind space come back. Pick one tiny job today."
+ },
+ {
+  "date": "2026-12-29",
+  "pillar": "Dance",
+  "image": "posts/ready/2026-12-29-lead-or-follow.jpg",
+  "art": "posts/art/lead-or-follow.html",
+  "url": "ceroc.com",
+  "foot": "#1b1b1b",
+  "format": "pick a side",
+  "altText": "Two cartoon dancers pointing at each other, one labelled Lead, one labelled Follow. Text: It's gone wrong. Whose fault was it?",
+  "question": "Lead or follow: whose fault was it?",
+  "idea": "When a move goes wrong both people say sorry at once, then laugh. In class we only give each other positive feedback, so officially it's nobody's fault. Unofficially, have your say."
+ },
+ {
+  "date": "2026-12-31",
+  "pillar": "Life",
+  "image": "posts/ready/2026-12-31-three-screws-left.jpg",
+  "art": "posts/art/three-screws-left.html",
+  "url": "whoareyoutogivemeadvice.co.uk",
+  "foot": "#1b1b1b",
+  "format": "pick a letter",
+  "altText": "A wonky bookcase with three screws left on the floor. Text: Bookcase finished. Three screws left over. You… A take it all apart again, B bin them, say nothing, C put them in the drawer of doom.",
+  "question": "A, B or C?",
+  "idea": "A former RAF engineer should say A. Book ch 23, A bodge job: sometimes good enough is the right call (for bookcases, not aircraft)."
+ },
+ {
+  "date": "2027-01-01",
+  "pillar": "Book promo",
+  "image": "posts/ready/2027-01-01-yet.jpg",
+  "art": "posts/art/yet.html",
+  "url": "whoareyoutogivemeadvice.co.uk",
+  "foot": "#ffffff",
+  "format": "fill the gap",
+  "altText": "Text: I can't, then a blank line to fill in, then a big yellow sticker saying yet. What's yours for 2027?",
+  "question": "What's your 'I can't… yet' for 2027?",
+  "idea": "Book ch 43, Yet. The week's one selling post: paperback, Kindle, or the audiobook read by Richard."
+ },
+ {
+  "date": "2027-01-04",
+  "pillar": "Book",
+  "image": "posts/ready/2027-01-04-meowing-dog.jpg",
+  "art": "posts/art/meowing-dog.html",
+  "url": "whoareyoutogivemeadvice.co.uk",
+  "foot": "#33221a",
+  "format": "character",
+  "altText": "A worried cartoon dog saying: meow? Text: What do people keep asking you to do that you're just not built for?",
+  "question": "What do people keep asking you to do that you're just not built for?",
+  "idea": "Book ch 22, Making a dog meow: stop beating yourself up about your meow and do more of your bark."
+ }
+]
