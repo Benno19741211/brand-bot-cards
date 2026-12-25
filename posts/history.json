@@ -20,10 +20,10 @@
  {
   "date": "2026-12-25",
   "pillar": "Christmas (no selling today)",
-  "format": "bingo",
-  "main_colour": "red #C8202F",
-  "object_drawn": "Christmas bingo card with nine squares (asleep by 3pm, one lonely sprout, dancing in the kitchen)",
-  "question": "How many have you got so far?",
-  "image": "posts/ready/2026-12-25-christmas-bingo.jpg"
+  "format": "joke scene",
+  "main_colour": "green #0B8457",
+  "object_drawn": "surprised dad and child in paper crowns opening a present tagged 'love from Mum + Dad'",
+  "question": "Which present surprised you most this morning?",
+  "image": "cards/brand-bot-2026-12-25-dads.jpg"
  }
 ]
