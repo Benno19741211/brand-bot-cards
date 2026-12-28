@@ -25,5 +25,14 @@
   "object_drawn": "surprised dad and child in paper crowns opening a present tagged 'love from Mum + Dad'",
   "question": "Which present surprised you most this morning?",
   "image": "cards/brand-bot-2026-12-25-dads.jpg"
+ },
+ {
+  "date": "2026-12-28",
+  "pillar": "Book",
+  "format": "pick a letter",
+  "main_colour": "light blue #A9D3E8",
+  "object_drawn": "yellow 'Jobs (October)' list stuck to a fridge door with a red magnet",
+  "question": "A, B, C, D or E: which one's still on your list?",
+  "image": "posts/ready/2026-12-28-the-list.jpg"
  }
 ]
