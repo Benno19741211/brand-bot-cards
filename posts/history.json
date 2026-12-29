@@ -34,5 +34,14 @@
   "object_drawn": "yellow 'Jobs (October)' list stuck to a fridge door with a red magnet",
   "question": "A, B, C, D or E: which one's still on your list?",
   "image": "posts/ready/2026-12-28-the-list.jpg"
+ },
+ {
+  "date": "2026-12-29",
+  "pillar": "Dance",
+  "format": "pick a side",
+  "main_colour": "pink #FF6F91 and turquoise #2FB6C9 halves",
+  "object_drawn": "two cartoon dancers, Lead and Follow, pointing at each other",
+  "question": "Lead or follow: whose fault was it?",
+  "image": "posts/ready/2026-12-29-lead-or-follow.jpg"
  }
 ]
