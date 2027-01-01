@@ -52,5 +52,14 @@
   "object_drawn": "wonky bookcase with three spare screws on the floor",
   "question": "A, B or C?",
   "image": "posts/ready/2026-12-31-three-screws-left.jpg"
+ },
+ {
+  "date": "2027-01-01",
+  "pillar": "Book promo",
+  "format": "fill the gap",
+  "main_colour": "green #17A673",
+  "object_drawn": "big yellow 'yet.' sticker under 'I can't' and a blank line to fill in",
+  "question": "What's your 'I can't… yet' for 2027?",
+  "image": "posts/ready/2027-01-01-yet.jpg"
  }
 ]
